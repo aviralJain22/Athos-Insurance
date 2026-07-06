@@ -1,0 +1,213 @@
+{
+  "source": "Agape Media Group",
+  "customers": [
+    {
+      "custId": 99,
+      "contactName": "Seymour, James M",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(817) 453-5858"
+      },
+      "policyHolder": "Champion Jiu Jitsu/MMA Academy",
+      "policies": [
+        {
+          "policyNumber": "9406",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "startDate": "08/12/2013",
+          "endDate": "08/12/2013"
+        },
+        {
+          "policyNumber": "9405",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "startDate": "08/12/2013",
+          "endDate": "08/12/2013"
+        },
+        {
+          "policyNumber": "9401",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/12/2013",
+          "endDate": "08/12/2013"
+        }
+      ]
+    },
+    {
+      "custId": 100,
+      "contactName": "Corinne Maloney",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(310) 994-7758"
+      },
+      "policyHolder": "Corinne Maloney",
+      "policies": [
+        {
+          "policyNumber": "1053",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/03/2012",
+          "endDate": "11/02/2012"
+        }
+      ]
+    },
+    {
+      "custId": 101,
+      "contactName": "Adam Joyce-Ramirez",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(213) 256-8780"
+      },
+      "policyHolder": "Adam Joyce-Ramirez",
+      "policies": [
+        {
+          "policyNumber": "1050",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/03/2012",
+          "endDate": "08/02/2012"
+        }
+      ]
+    },
+    {
+      "custId": 106,
+      "contactName": "David Caidar",
+      "contactInfo": {
+        "email": "davidcaidar@gmail.com",
+        "phone": "(818) 303-1742"
+      },
+      "policyHolder": "Avyan Productions, LLC",
+      "policies": [
+        {
+          "policyNumber": "1054",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/03/2012",
+          "endDate": "08/02/2012"
+        }
+      ]
+    },
+    {
+      "custId": 97,
+      "contactName": "Bradley Kidd",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(440) 241-9900"
+      },
+      "policyHolder": "Progressive Combative Systems, LLC",
+      "policies": [
+        {
+          "policyNumber": "3963",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "startDate": "08/01/2013",
+          "endDate": "08/01/2014"
+        },
+        {
+          "policyNumber": "1047",
+          "policyType": "IM",
+          "status": "NEW-QUOTED",
+          "statusDate": "04/26/2019",
+          "startDate": "08/01/2012",
+          "endDate": "08/01/2013"
+        }
+      ]
+    },
+    {
+      "custId": 102,
+      "contactName": "Jonathan Mince",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(407) 252-0618"
+      },
+      "policyHolder": "Jonathan Aubrey Mince - JAM Product",
+      "policies": [
+        {
+          "policyNumber": "1051",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/07/2012",
+          "endDate": "08/13/2012"
+        }
+      ]
+    },
+    {
+      "custId": 135,
+      "contactName": "Colby Haizner",
+      "contactInfo": {
+        "email": "kat@athosinsurance.com",
+        "phone": "(440) 342-5381"
+      },
+      "policyHolder": "Southern Hills Youth Football",
+      "policies": [
+        {
+          "policyNumber": "1074",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "startDate": "08/01/2017",
+          "endDate": "08/01/2018"
+        }
+      ]
+    },
+    {
+      "custId": 98,
+      "contactName": "Todd Roberts",
+      "contactInfo": {
+        "email": "service@athosinsurance.com",
+        "phone": "(402) 641-9025"
+      },
+      "policyHolder": "Aikido of Nebraska",
+      "policies": [
+        {
+          "policyNumber": "29693",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "policyHolderName": "Aikido of Nebraska Inc.",
+          "startDate": "08/01/2017",
+          "endDate": "08/01/2018"
+        },
+        {
+          "policyNumber": "21801",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "policyHolderName": "Aikido of Nebraska Inc.",
+          "startDate": "08/01/2016",
+          "endDate": "08/01/2017"
+        },
+        {
+          "policyNumber": "14436",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "policyHolderName": "Aikido of Nebraska Inc.",
+          "startDate": "08/01/2015",
+          "endDate": "08/01/2016"
+        },
+        {
+          "policyNumber": "N/A",
+          "policyType": "IM",
+          "status": "RENEWAL-QUOTED",
+          "statusDate": "07/24/2020",
+          "policyHolderName": "Aikido of Nebraska - [FLD-CO]",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "policyNumber": "3711",
+          "policyType": "IM",
+          "status": "RENEWAL",
+          "policyHolderName": "Aikido of Nebraska",
+          "startDate": "08/01/2012",
+          "endDate": "08/01/2013"
+        },
+        {
+          "policyNumber": "1048",
+          "policyType": "IM",
+          "status": "NEW BUSINESS",
+          "policyHolderName": "Aikido of Nebraska",
+          "startDate": "08/01/2012",
+          "endDate": "08/01/2012"
+        }
+      ]
+    }
+  ]
+}
